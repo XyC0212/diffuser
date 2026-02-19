@@ -6,7 +6,7 @@ from diffuser.utils import watch
 
 ## automatically make experiment names for planning
 ## by labelling folders with these args
-
+DEVICE = "cuda:1"
 args_to_watch = [
     ('prefix', ''),
     ('horizon', 'H'),
@@ -59,7 +59,7 @@ base = {
         'save_parallel': False,
         'n_reference': 8,
         'bucket': None,
-        'device': 'cuda',
+        'device': DEVICE,
         'seed': None,
     },
 
@@ -102,7 +102,7 @@ base = {
         'save_parallel': False,
         'n_reference': 8,
         'bucket': None,
-        'device': 'cuda',
+        'device': DEVICE,
         'seed': None,
     },
 
@@ -112,7 +112,7 @@ base = {
         'max_episode_length': 1000,
         'batch_size': 64,
         'preprocess_fns': [],
-        'device': 'cuda',
+        'device': DEVICE,
         'seed': None,
 
         ## sample_kwargs
